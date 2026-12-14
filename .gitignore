@@ -1,0 +1,66 @@
+# Secrets and local configuration
+config.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Browser sessions / authenticated state
+browser_profile/
+browser_profile_*/
+session_data/
+playwright-profile/
+storage_state*.json
+
+# Personal course data and generated RAG indexes
+study_sources/
+textbook_index.json
+reference_questions.json
+reference_review.json
+question_bank.json
+course_points.json
+resume.json
+answer_history.jsonl
+study_import_report.json
+platform_mastery_audit.json
+platform_points_audit.json
+course_completion_audit.*
+full_run_*.json
+recent_logs.json
+shuati_log.txt
+session_log.txt
+probe_out/
+exports/
+backups/
+题库导出.*
+*答案备忘*.md
+*备忘*.md
+*.csv
+*.jsonl
+
+# Diagnostics / temporary artifacts
+answer_card_status.json
+answer_card_unanswered.png
+*_trial.json
+*_live.json
+*_debug.json
+precheck_debug.json
+browser_profile_audit/
+blocked_question_*.json
+first_point_*.json
+next_hidden.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "provider": "deepseek",
+  "deepseek_api_key": "",
+  "deepseek_base_url": "https://api.deepseek.com",
+  "deepseek_model": "deepseek-flash",
+  "gemini_api_key": "",
+  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_proxy": "",
+  "max_passes_per_point": 8,
+  "max_sweeps": 1,
+  "min_seconds_per_question": 0.4,
+  "concurrency": 1,
+  "ai_timeout": 45
+}

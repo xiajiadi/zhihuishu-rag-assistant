@@ -1,0 +1,12 @@
+{
+  "course_id": null,
+  "class_id": null,
+  "completed_questions": 0,
+  "last_completed_point": null,
+  "verified_completed_points": [],
+  "skipped_no_exam_points": [],
+  "last_verified_result": null,
+  "last_verified_at": null,
+  "verified_completed_point_ids": [],
+  "skipped_no_exam_point_ids": []
+}
